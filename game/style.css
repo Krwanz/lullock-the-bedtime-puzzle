@@ -1,0 +1,99 @@
+/* Lullock page: a dark, quiet frame around the canvas. System fonts only,
+   nothing fetched, so the page opens with no network at all. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0e1f;
+  color: #d8dcea;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 20px 28px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.title-block h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 34px;
+  letter-spacing: 0.04em;
+  color: #f0e6c8;
+}
+
+.tagline {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: #9aa3c2;
+}
+
+.controls button {
+  background: transparent;
+  border: 1px solid #4a5478;
+  color: #c9cfe6;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.controls button:hover {
+  border-color: #c9b98a;
+  color: #f0e6c8;
+}
+
+#stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 14px;
+  border-radius: 18px;
+  background: #141a33;
+  touch-action: none;
+  cursor: grab;
+}
+
+#stage:active { cursor: grabbing; }
+
+#hint {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 17px;
+  color: #c9cfe6;
+  margin: 14px 0 0;
+}
+
+#progress {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7e88ad;
+  margin: 14px 0 0;
+}
+
+.howto {
+  margin: 18px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #8b93b5;
+  max-width: 72ch;
+}
+
+/* In screenshot mode the page chrome steps aside: the still is the game. */
+body.shot .howto,
+body.shot .controls { display: none; }

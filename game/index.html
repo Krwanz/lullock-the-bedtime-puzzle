@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage-wrap">
+  <header class="hud">
+    <div class="title-block">
+      <h1>Lullock</h1>
+      <p class="tagline">the bedtime puzzle that dims you to sleep</p>
+    </div>
+    <div class="controls">
+      <button id="sound" type="button">sound: on (M)</button>
+      <button id="again" type="button" hidden>begin again (R)</button>
+    </div>
+  </header>
+  <canvas id="stage" width="1280" height="720" aria-label="Lullock puzzle: a slow wheel of eight lights to settle into their hollows"></canvas>
+  <footer class="hud">
+    <p id="hint">drag the wheel, slowly — match each light to the hollow with its mark</p>
+    <p id="progress">no light at rest yet</p>
+  </footer>
+  <p class="howto">How to play: drag the wheel, or use the left and right arrow keys. When a light drifts onto the hollow carrying its mark, it settles there and the room grows a little darker and quieter. Settle all eight lights and the game closes with three slow breaths. There is no score, no timer and no way to lose — the whole point is to wind down.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
